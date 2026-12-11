@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Kontakt | Rausmark OÜ</title>
   <link rel="stylesheet" href="../styles.css">
-  <script src="../contact.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#sisu">Liigu sisu juurde</a>
@@ -35,13 +34,14 @@ Tegevjuht: Andres Saar<br />
 Tel: <a href="tel:+3725034687">+372 5034687</a><br />
 <a href="mailto:andres@rausmark.ee">andres@rausmark.ee</a></p></section>
     <section class="panel"><h2>KIRJA SAATMINE:</h2>
-      <form id="contact-form" action="mailto:andres@rausmark.ee" method="get">
+      <form id="contact-form" action="https://formsubmit.co/andres@rausmark.ee" method="post">
+        <input type="hidden" name="_subject" value="Kiri Rausmarki veebilehelt">
         <label>Sinu nimi<input type="text" name="nimi" maxlength="400" autocomplete="name"></label>
         <label>Sinu telefon<input type="tel" name="number" maxlength="400" autocomplete="tel"></label>
         <label>Sinu email<input type="email" name="email" maxlength="400" autocomplete="email"></label>
         <label>Sinu sõnum<textarea name="tekst" rows="5" maxlength="2000" required></textarea></label>
         <button class="button" type="submit">Saada kiri</button>
-        <p class="form-note">Vorm avab täidetud kirja sinu e-posti rakenduses.</p>
+        <p class="form-note">Vorm edastab sõnumi FormSubmiti kaudu aadressile andres@rausmark.ee.</p>
       </form>
     </section>
   </div></div>
